@@ -1,0 +1,6 @@
+[
+  { "value": "baja", "label": "Baja: puede atenderse en los próximos días" },
+  { "value": "media", "label": "Media: afecta el uso normal del espacio" },
+  { "value": "alta", "label": "Alta: requiere atención el mismo día" },
+  { "value": "critica", "label": "Crítica: representa un riesgo inmediato" }
+]

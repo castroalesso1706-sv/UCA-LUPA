@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "category": "Editoriales",
+    "title": "La trampa del descontento político",
+    "date": "2026-10-09",
+    "image": "../images/editorial-trampa-descontento.webp",
+    "layout": "inline"
+  },
+  {
+    "id": 2,
+    "category": "Noticias",
+    "title": "Foro de la Realidad Sociopolítica Segundo Montes, S.J.: territorio, trabajo y ciudadanía",
+    "date": "2026-10-22",
+    "image": "../images/foro-realidad-sociopolitica.webp",
+    "layout": "stacked"
+  },
+  {
+    "id": 3,
+    "category": "Artículos",
+    "title": "Donde dije digo, digo Diego",
+    "date": "2026-10-22",
+    "layout": "text"
+  }
+]

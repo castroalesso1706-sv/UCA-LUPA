@@ -1,0 +1,30 @@
+[
+  {
+    "id": "acumula",
+    "title": "Acumula en Mercaduca",
+    "description": "Cada $1 que gastas en Mercaduca se convierte en 10 puntos, muestra tu código QR en caja y listo.",
+    "icon": "../images/icon-bag.svg",
+    "tone": "yellow"
+  },
+  {
+    "id": "canjea",
+    "title": "Canjea en la cafetería",
+    "description": "Usa tus puntos para descuentos en bebidas y combos de la Cafetería UCA.",
+    "icon": "../images/icon-cup.svg",
+    "tone": "navy"
+  },
+  {
+    "id": "sube-nivel",
+    "title": "Sube de nivel",
+    "description": "Mientras más compras, más rápido sumas: los niveles Búho y Búho Dorado dan puntos extra.",
+    "icon": "../images/icon-star.svg",
+    "tone": "yellow"
+  },
+  {
+    "id": "cuenta",
+    "title": "Todo en tu cuenta",
+    "description": "Tu saldo y tu código QR viven en UCALUPA, revisa tus movimientos cuando quieras.",
+    "icon": "../images/icon-qr.svg",
+    "tone": "navy"
+  }
+]

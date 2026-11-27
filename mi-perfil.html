@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mi perfil UCALUPA: saldo de puntos, nivel, código QR para caja, recompensas y movimientos recientes.">
+  <meta name="theme-color" content="#0b3b70">
+  <title>Mi perfil | Universidad Centroamericana José Simeón Cañas</title>
+
+  <link rel="icon" type="image/webp" href="shared/layout/navbar/images/logo-uca.webp">
+
+  <link rel="stylesheet" href="core/styles/variables.css">
+  <link rel="stylesheet" href="core/styles/reset.css">
+  <link rel="stylesheet" href="core/styles/base.css">
+  <link rel="stylesheet" href="shared/layout/navbar/navbar.css">
+  <link rel="stylesheet" href="shared/layout/footer/footer.css">
+  <link rel="stylesheet" href="shared/components/button/button.css">
+  <link rel="stylesheet" href="shared/components/reveal/reveal.css">
+  <link rel="stylesheet" href="shared/components/icon-badge/icon-badge.css">
+  <link rel="stylesheet" href="shared/components/progress-bar/progress-bar.css">
+  <link rel="stylesheet" href="shared/components/reward-card/reward-card.css">
+  <link rel="stylesheet" href="features/profile/profile.css">
+  <link rel="stylesheet" href="features/profile/summary/summary.css">
+  <link rel="stylesheet" href="features/profile/wallet/wallet.css">
+  <link rel="stylesheet" href="features/profile/redeem/redeem.css">
+  <link rel="stylesheet" href="features/profile/movements/movements.css">
+
+  <script type="module" src="shared/layout/navbar/navbar.js"></script>
+  <script type="module" src="shared/layout/footer/footer.js"></script>
+  <script type="module" src="features/profile/profile.js"></script>
+</head>
+<body>
+  <header class="site-header" data-navbar></header>
+
+  <main id="main-content" class="profile" tabindex="-1" data-profile>
+    <div class="profile__layout container">
+      <h1 class="visually-hidden">Mi perfil</h1>
+
+      <section class="balance-card" aria-labelledby="balance-title" data-balance-card>
+        <div class="balance-card__header">
+          <span class="icon-badge icon-badge--yellow balance-card__icon" aria-hidden="true"></span>
+          <h2 class="balance-card__title" id="balance-title">Tu saldo disponible</h2>
+        </div>
+        <p class="balance-card__amount">
+          <span class="balance-card__value" aria-hidden="true" data-balance-value>0</span>
+          <span class="balance-card__unit" aria-hidden="true">puntos</span>
+          <span class="visually-hidden" data-balance-label></span>
+        </p>
+        <div data-balance-progress></div>
+        <p class="balance-card__goal" data-balance-goal></p>
+        <div class="balance-card__actions">
+          <a class="button button--accent" href="#canjea">Canjear ahora</a>
+          <a class="button button--light" href="rewards.html#como-funciona">Cómo sumar más</a>
+        </div>
+      </section>
+
+      <section class="tier-card" aria-labelledby="tier-title" data-tier-card>
+        <div class="tier-card__header">
+          <h2 class="tier-card__title" id="tier-title">Tu nivel <span class="tier-card__badge" data-tier-name></span></h2>
+          <p class="tier-card__period">Puntos de los últimos 12 meses</p>
+        </div>
+        <div data-tier-progress></div>
+        <div class="tier-card__scale">
+          <span class="tier-card__current">
+            <span aria-hidden="true"><span data-tier-points>0</span> puntos</span>
+            <span class="visually-hidden" data-tier-label></span>
+          </span>
+          <span class="tier-card__target" data-tier-target></span>
+        </div>
+        <p class="tier-card__hint" data-tier-hint></p>
+      </section>
+
+      <aside class="profile__aside" aria-label="Tu código y bonos">
+        <section class="member-card" aria-labelledby="member-title">
+          <h2 class="member-card__eyebrow" id="member-title">Tu código para caja</h2>
+          <div class="member-card__qr">
+            <img width="277" height="276" alt="" data-member-qr>
+          </div>
+          <p class="member-card__name" data-member-name></p>
+          <p class="member-card__meta" data-member-meta></p>
+          <p class="member-card__hint">Muestra este código en caja, en Mercaduca o en la Cafetería UCA.</p>
+          <button class="button button--outline button--block member-card__action" type="button" data-qr-open>Ampliar código</button>
+        </section>
+
+        <section class="bonus-card" aria-labelledby="bonus-title" data-bonus>
+          <h2 class="bonus-card__title" id="bonus-title" data-bonus-title></h2>
+          <p class="bonus-card__description" data-bonus-description></p>
+        </section>
+      </aside>
+
+      <section class="redeem" id="canjea" aria-labelledby="redeem-title">
+        <h2 class="profile__heading" id="redeem-title">Canjea ahora</h2>
+        <ul class="redeem__list" data-redeem-list></ul>
+      </section>
+
+      <section class="movements" aria-labelledby="movements-title">
+        <h2 class="profile__heading" id="movements-title">Movimientos recientes</h2>
+        <div class="movements__table-wrapper">
+          <table class="movements__table">
+            <thead class="visually-hidden">
+              <tr>
+                <th scope="col">Fecha</th>
+                <th scope="col">Lugar</th>
+                <th scope="col">Detalle</th>
+                <th scope="col">Puntos</th>
+              </tr>
+            </thead>
+            <tbody data-movements-body></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <dialog class="qr-dialog" aria-labelledby="qr-dialog-title" data-qr-dialog>
+      <div class="qr-dialog__panel">
+        <h2 class="qr-dialog__title" id="qr-dialog-title">Tu código para caja</h2>
+        <img class="qr-dialog__image" width="277" height="276" alt="" data-member-qr>
+        <p class="qr-dialog__name" data-member-name></p>
+        <button class="button button--primary button--block qr-dialog__close" type="button" data-qr-close>Cerrar</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+</body>
+</html>

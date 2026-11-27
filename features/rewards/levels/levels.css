@@ -1,0 +1,94 @@
+.levels__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.levels__item {
+  display: flex;
+}
+
+.level-card {
+  width: 100%;
+  padding: 1.75rem 1.75rem 2rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 6px 18px rgba(12, 26, 61, 0.06);
+  transition:
+    transform var(--duration-base) var(--ease-emphasized),
+    box-shadow var(--duration-base) var(--ease-emphasized);
+}
+
+.level-card--featured {
+  border: 2px solid var(--color-gold-soft);
+  background: linear-gradient(180deg, #fffcf2 0%, var(--color-surface) 45%);
+}
+
+.level-card__header {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.level-card__name {
+  color: var(--color-primary-deep);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.level-card__range {
+  margin-top: 0.5rem;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+}
+
+.level-card__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  margin-top: 1.25rem;
+}
+
+.level-card__benefit {
+  position: relative;
+  padding-left: 1.75rem;
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.level-card__benefit::before {
+  content: "";
+  position: absolute;
+  top: 0.2em;
+  left: 0.25rem;
+  width: 0.4375rem;
+  height: 0.8125rem;
+  border-right: 2px solid var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  transform: rotate(45deg);
+}
+
+.level-card--featured .level-card__benefit::before {
+  border-color: var(--color-gold);
+}
+
+@media (hover: hover) {
+  .level-card:hover {
+    box-shadow: 0 16px 36px rgba(12, 26, 61, 0.12);
+    transform: translateY(-4px);
+  }
+}
+
+@media (max-width: 900px) {
+  .levels__list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    max-width: 32rem;
+  }
+
+  .level-card {
+    padding: 1.5rem;
+  }
+}

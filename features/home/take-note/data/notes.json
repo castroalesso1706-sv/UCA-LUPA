@@ -1,0 +1,61 @@
+[
+  {
+    "id": "actos-graduacion",
+    "tab": "Actos de graduación",
+    "title": "Instructivo para graduandos y graduandas",
+    "description": [
+      {
+        "text": "Indicaciones logísticas, programación para la toma de fotografías grupales e información detallada sobre los actos de graduación del "
+      },
+      {
+        "text": "24, 30 y 31 de octubre",
+        "style": "strong"
+      },
+      {
+        "text": "."
+      }
+    ],
+    "links": [
+      {
+        "label": "Instructivo"
+      }
+    ],
+    "media": {
+      "type": "icon",
+      "src": "../images/icon-graduation.svg",
+      "alt": ""
+    }
+  },
+  {
+    "id": "encuesta-iudop",
+    "tab": "Encuesta del Iudop",
+    "title": "Resultados de encuesta",
+    "description": "Resultados de la encuesta “Evaluación ciudadana del séptimo año de gobierno de Nayib Bukele y del desempeño de las municipalidades y la Asamblea Legislativa”, elaborada por el Instituto Universitario de Opinión Pública (Iudop).",
+    "links": [
+      {
+        "label": "Consultar los resultados"
+      }
+    ],
+    "media": {
+      "type": "image",
+      "src": "../images/encuesta-iudop.webp",
+      "alt": "Portada de la encuesta Evaluación ciudadana del séptimo año de gobierno de Nayib Bukele, junio 2026"
+    }
+  },
+  {
+    "id": "informe-oudh",
+    "tab": "Informe OUDH",
+    "title": "Informe del Observatorio Universitario de Derechos Humanos",
+    "description": "El Observatorio Universitario de Derechos Humanos (OUDH) publicó el informe anual 2025: “El estado de los derechos humanos en El Salvador”.",
+    "links": [
+      {
+        "label": "Informe"
+      }
+    ],
+    "media": {
+      "type": "image",
+      "src": "../images/informe-oudh-2025.webp",
+      "alt": "Portada del Informe anual 2025: El estado de los derechos humanos en El Salvador"
+    }
+  }
+]

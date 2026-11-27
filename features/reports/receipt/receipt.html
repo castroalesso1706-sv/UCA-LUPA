@@ -1,0 +1,36 @@
+<span class="receipt__icon" aria-hidden="true"></span>
+<h2 class="receipt__title" tabindex="-1" data-success-focus>Reporte enviado exitosamente</h2>
+<p class="receipt__text">Su información ha sido registrada de manera segura en el sistema institucional de la UCA.</p>
+
+<div class="receipt__card">
+  <div class="receipt__folio">
+    <span class="receipt__folio-label">Número de folio</span>
+    <span class="receipt__folio-value" data-receipt="folio"></span>
+  </div>
+
+  <dl class="receipt__rows">
+    <div class="receipt__row">
+      <dt class="receipt__term receipt__term--date">Fecha y hora:</dt>
+      <dd class="receipt__value" data-receipt="date"></dd>
+    </div>
+    <div class="receipt__row">
+      <dt class="receipt__term receipt__term--student">Estudiante:</dt>
+      <dd class="receipt__value" data-receipt="name"></dd>
+    </div>
+    <div class="receipt__row">
+      <dt class="receipt__term receipt__term--carnet">Carné:</dt>
+      <dd class="receipt__value" data-receipt="carnet"></dd>
+    </div>
+    <div class="receipt__row">
+      <dt class="receipt__term receipt__term--faculty">Facultad:</dt>
+      <dd class="receipt__value" data-receipt="faculty"></dd>
+    </div>
+  </dl>
+
+  <div class="receipt__detail">
+    <p class="receipt__detail-label">Detalle:</p>
+    <p class="receipt__detail-value" data-receipt="detail"></p>
+  </div>
+</div>
+
+<button class="button receipt__action" type="button" data-form-reset>Enviar otro reporte</button>

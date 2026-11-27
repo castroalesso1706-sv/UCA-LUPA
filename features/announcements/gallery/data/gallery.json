@@ -1,0 +1,65 @@
+[
+  {
+    "id": "destacado",
+    "label": "Anuncio destacado",
+    "layout": "full",
+    "items": [
+      {
+        "id": "ucalupa",
+        "name": "UCA LUPA: Recupera lo perdido. ¡Entérate!",
+        "src": "../images/ucalupa-recupera-lo-perdido.webp",
+        "width": 1796,
+        "height": 717
+      }
+    ]
+  },
+  {
+    "id": "programas",
+    "label": "Programas UCA",
+    "layout": "stack",
+    "items": [
+      {
+        "id": "escuela-idiomas",
+        "name": "Escuela de Idiomas UCA: ¡Hola! Aprende español, ¡cómo debe ser! Lee, comprende, escribe y conversa",
+        "src": "../images/escuela-idiomas-espanol.webp",
+        "width": 965,
+        "height": 297
+      },
+      {
+        "id": "experiencia-uca",
+        "name": "Viví la experiencia de ser UCA",
+        "src": "../images/experiencia-uca.webp",
+        "width": 760,
+        "height": 300
+      }
+    ]
+  },
+  {
+    "id": "cultura",
+    "label": "Cultura y artes",
+    "layout": "slider",
+    "items": [
+      {
+        "id": "talleres-artes",
+        "name": "Talleres en Artes 2026: danza. Inscripciones abiertas",
+        "src": "../images/talleres-artes-2026.webp",
+        "width": 526,
+        "height": 761
+      },
+      {
+        "id": "formaciones-artes",
+        "name": "Formaciones en Artes, ciclo II 2025",
+        "src": "../images/formaciones-artes.webp",
+        "width": 607,
+        "height": 767
+      },
+      {
+        "id": "marzo-teatral",
+        "name": "Temporada Marzo Teatral UCA, ciclo 01",
+        "src": "../images/marzo-teatral.webp",
+        "width": 570,
+        "height": 767
+      }
+    ]
+  }
+]

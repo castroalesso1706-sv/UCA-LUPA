@@ -1,0 +1,68 @@
+<a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+<div class="topbar">
+  <div class="topbar__inner">
+    <div class="topbar__tools">
+      <form class="search" role="search" method="get">
+        <label class="visually-hidden" for="topbar-search">Buscar en el sitio</label>
+        <input class="search__input" id="topbar-search" type="search" name="q" placeholder="Buscar" autocomplete="off">
+        <button class="search__button" type="submit" aria-label="Buscar">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+      </form>
+      <ul class="quick-links" data-quick-links="desktop"></ul>
+    </div>
+    <a class="topbar__direct">Enlaces directos</a>
+  </div>
+</div>
+
+<div class="navbar">
+  <div class="navbar__inner container">
+    <a class="brand" data-resolve-href="../../../index.html">
+      <img class="brand__logo" data-resolve-src="images/logo-uca.webp" alt="" width="66" height="90">
+      <span class="brand__name">
+        <span>Universidad Centroamericana</span>
+        <span>José Simeón Cañas</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <ul class="nav__list" data-nav-list="desktop"></ul>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="navbar__action" type="button" aria-label="Abrir búsqueda" aria-controls="navbar-drawer" data-drawer-search>
+        <span class="icon-search" aria-hidden="true"></span>
+      </button>
+      <button class="navbar__action" type="button" aria-label="Abrir menú" aria-controls="navbar-drawer" aria-expanded="false" data-drawer-toggle>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="drawer" id="navbar-drawer" data-drawer inert>
+  <div class="drawer__overlay" data-drawer-close></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="navbar-drawer-title">
+    <div class="drawer__header">
+      <p class="drawer__title" id="navbar-drawer-title">Menú</p>
+      <button class="drawer__close" type="button" aria-label="Cerrar menú" data-drawer-close></button>
+    </div>
+
+    <form class="search search--drawer" role="search" method="get">
+      <label class="visually-hidden" for="drawer-search">Buscar en el sitio</label>
+      <input class="search__input" id="drawer-search" type="search" name="q" placeholder="Buscar en la UCA" autocomplete="off" data-drawer-search-input>
+      <button class="search__button" type="submit" aria-label="Buscar">
+        <span class="icon-search" aria-hidden="true"></span>
+      </button>
+    </form>
+
+    <nav aria-label="Navegación principal móvil">
+      <ul class="drawer__nav" data-nav-list="drawer"></ul>
+    </nav>
+
+    <ul class="drawer__quick-links" data-quick-links="drawer"></ul>
+
+    <a class="drawer__direct">Enlaces directos</a>
+  </div>
+</div>

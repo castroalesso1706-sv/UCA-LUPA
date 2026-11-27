@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Tutorías de acompañamiento ciclo 02/2026: del 6 de octubre al 23 de noviembre",
+    "src": "../images/tutorias-acompanamiento.webp",
+    "mobilePosition": "4% center"
+  },
+  {
+    "id": 2,
+    "name": "Admisión a posgrados ciclo 01/2027",
+    "src": "../images/admision-posgrados.webp",
+    "mobilePosition": "6% center"
+  },
+  {
+    "id": 3,
+    "name": "XXXVII aniversario de los mártires de la UCA",
+    "src": "../images/aniversario-martires.webp",
+    "mobilePosition": "46% center"
+  },
+  {
+    "id": 4,
+    "name": "Búho de UCA LUPA animado",
+    "src": "../images/buho-animado.gif",
+    "position": "center 72%",
+    "mobilePosition": "center 50%",
+    "duration": 10000
+  }
+]

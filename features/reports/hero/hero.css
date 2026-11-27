@@ -1,0 +1,14 @@
+.reports-hero__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1795 / 467;
+  object-fit: cover;
+  object-position: left center;
+  background-color: var(--color-primary-deep);
+}
+
+@media (max-width: 640px) {
+  .reports-hero__image {
+    aspect-ratio: 13 / 5;
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "accreditations": [
+    {
+      "id": "cca",
+      "name": "Comisión de Acreditación de la Calidad de la Educación Superior (CdA)",
+      "image": "../images/acreditacion-cca.webp"
+    },
+    {
+      "id": "hceres",
+      "name": "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (Hcéres)",
+      "image": "../images/acreditacion-hceres.webp"
+    }
+  ],
+  "legalLinks": [
+    {
+      "id": "aviso-privacidad",
+      "label": "Aviso de privacidad",
+      "href": "https://uca.edu.sv/"
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "href": "https://www.facebook.com/search/pages?q=UCA%20El%20Salvador",
+      "icon": "../images/icon-facebook.svg"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "href": "https://www.instagram.com/uca_elsalvador",
+      "icon": "../images/icon-instagram.svg"
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "href": "https://www.tiktok.com/search?q=UCA%20El%20Salvador",
+      "icon": "../images/icon-tiktok.svg"
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "href": "https://x.com/UCA_ES",
+      "icon": "../images/icon-x.svg"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "href": "https://www.youtube.com/results?search_query=UCA+El+Salvador",
+      "icon": "../images/icon-youtube.svg"
+    }
+  ],
+  "institution": {
+    "name": "Universidad Centroamericana José Simeón Cañas",
+    "address": "Bulevar Los Próceres, distrito de Antiguo Cuscatlán, municipio de La Libertad Este, departamento de La Libertad, El Salvador, Centroamérica",
+    "schedule": "Horario de atención administrativa: Lunes a viernes, de 8:00 a.m. a 12 del mediodía y de 1:00 a 5:45 p.m.",
+    "phone": {
+      "label": "(503) 2210-6600",
+      "href": "tel:+50322106600"
+    },
+    "email": {
+      "label": "direccion.comunicaciones@uca.edu.sv",
+      "href": "mailto:direccion.comunicaciones@uca.edu.sv"
+    }
+  }
+}

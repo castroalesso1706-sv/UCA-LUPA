@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anuncios de la Universidad Centroamericana José Simeón Cañas: UCA LUPA, programas, cultura, artes y convocatorias.">
+  <meta name="theme-color" content="#0b3b70">
+  <title>Anuncios | Universidad Centroamericana José Simeón Cañas</title>
+
+  <link rel="icon" type="image/webp" href="shared/layout/navbar/images/logo-uca.webp">
+
+  <link rel="stylesheet" href="core/styles/variables.css">
+  <link rel="stylesheet" href="core/styles/reset.css">
+  <link rel="stylesheet" href="core/styles/base.css">
+  <link rel="stylesheet" href="shared/layout/navbar/navbar.css">
+  <link rel="stylesheet" href="shared/layout/footer/footer.css">
+  <link rel="stylesheet" href="shared/components/reveal/reveal.css">
+  <link rel="stylesheet" href="features/announcements/gallery/gallery.css">
+  <link rel="stylesheet" href="features/announcements/calls/calls.css">
+
+  <script type="module" src="shared/layout/navbar/navbar.js"></script>
+  <script type="module" src="shared/layout/footer/footer.js"></script>
+  <script type="module" src="features/announcements/announcements.js"></script>
+</head>
+<body>
+  <header class="site-header" data-navbar></header>
+
+  <main id="main-content" tabindex="-1">
+    <h1 class="visually-hidden">Anuncios</h1>
+
+    <section class="gallery" aria-label="Anuncios" data-announcements-gallery></section>
+
+    <section class="calls" aria-labelledby="calls-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="calls-title">Convocatorias</h2>
+        <ul class="calls__list" data-announcements-calls></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+</body>
+</html>

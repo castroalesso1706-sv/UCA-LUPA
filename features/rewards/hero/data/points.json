@@ -1,0 +1,14 @@
+{
+  "program": "UCALUPA Puntos",
+  "level": "Nivel Búho",
+  "points": 620,
+  "progress": 80,
+  "goal": {
+    "points": 800,
+    "reward": "un combo gratis"
+  },
+  "latest": {
+    "label": "Hoy · Mercaduca",
+    "points": 47
+  }
+}

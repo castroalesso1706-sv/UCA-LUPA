@@ -1,0 +1,219 @@
+.rewards-hero {
+  overflow: hidden;
+  background: var(--color-yellow) url("images/mercaduca-fondo.webp") right center / cover no-repeat;
+}
+
+.rewards-hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 24rem);
+  align-items: end;
+  gap: 3rem;
+  min-height: 33rem;
+  padding-block: 4rem 3.5rem;
+}
+
+.rewards-hero__content {
+  align-self: center;
+  max-width: 44rem;
+}
+
+.rewards-hero__title {
+  color: var(--color-on-primary);
+  font-size: clamp(2rem, 3.3vw, 2.875rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 14px rgba(122, 84, 0, 0.28);
+}
+
+.rewards-hero__highlight {
+  color: var(--color-primary-deep);
+  text-shadow: none;
+}
+
+.rewards-hero__text {
+  max-width: 34rem;
+  margin-top: 2rem;
+  color: var(--color-primary-deep);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.rewards-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.rewards-hero__note {
+  margin-top: 1.25rem;
+  color: var(--color-primary-deep);
+  font-size: 0.8125rem;
+}
+
+.points-card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 24px 48px rgba(12, 26, 61, 0.22);
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition:
+    opacity var(--duration-reveal) var(--ease-emphasized),
+    transform var(--duration-reveal) var(--ease-emphasized);
+}
+
+.points-card.is-animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.points-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.points-card__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--color-primary-deep);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.points-card__icon {
+  --icon-badge-size: 2rem;
+}
+
+.points-card__badge {
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.points-card__balance {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: var(--color-primary-deep);
+}
+
+.points-card__value {
+  font-size: 3rem;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.points-card__unit {
+  color: var(--color-text-soft);
+  font-size: 1.125rem;
+}
+
+.points-card__progress {
+  margin-top: 1.125rem;
+}
+
+.points-card__goal {
+  margin-top: 0.625rem;
+  color: var(--color-text-soft);
+  font-size: 0.75rem;
+}
+
+.points-card__latest {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.125rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.points-card__latest-label {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.points-card__earned {
+  display: flex;
+  align-items: baseline;
+  gap: 0.375rem;
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.points-card__earned.is-highlighted {
+  animation: points-earned-pop 700ms var(--ease-emphasized);
+}
+
+@keyframes points-earned-pop {
+  0% {
+    transform: scale(1);
+  }
+
+  40% {
+    color: var(--color-gold);
+    transform: scale(1.12);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 960px) {
+  .rewards-hero {
+    background-image:
+      linear-gradient(180deg, rgba(255, 196, 0, 0.97) 0%, rgba(255, 196, 0, 0.9) 55%, rgba(255, 196, 0, 0.55) 100%),
+      url("images/mercaduca-fondo.webp");
+    background-position: center, 70% center;
+  }
+
+  .rewards-hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+    min-height: 0;
+    padding-block: 3rem 2.5rem;
+  }
+
+  .points-card {
+    width: 100%;
+    max-width: 26rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .rewards-hero__inner {
+    padding-block: 2.25rem 2rem;
+  }
+
+  .rewards-hero__text {
+    margin-top: 1.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .rewards-hero__actions .button {
+    flex: 1 1 auto;
+  }
+
+  .points-card {
+    padding: 1.25rem;
+  }
+
+  .points-card__value {
+    font-size: 2.5rem;
+  }
+}

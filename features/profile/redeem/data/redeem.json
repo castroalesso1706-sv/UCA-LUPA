@@ -1,0 +1,30 @@
+[
+  {
+    "id": "descuento-10",
+    "points": 150,
+    "tag": "Cafetería",
+    "title": "10 % de descuento",
+    "description": "En cualquier bebida, caliente o fría."
+  },
+  {
+    "id": "descuento-20",
+    "points": 300,
+    "tag": "Cafetería",
+    "title": "20 % de descuento",
+    "description": "En toda tu compra en la cafetería."
+  },
+  {
+    "id": "bebida-gratis",
+    "points": 500,
+    "tag": "Cafetería",
+    "title": "Bebida del día gratis",
+    "description": "Café, té o refresco del día."
+  },
+  {
+    "id": "combo-gratis",
+    "points": 800,
+    "tag": "Cafetería",
+    "title": "Combo gratis",
+    "description": "Bebida + pan dulce a tu elección."
+  }
+]

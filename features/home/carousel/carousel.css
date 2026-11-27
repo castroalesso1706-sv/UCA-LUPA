@@ -1,0 +1,224 @@
+.home-hero {
+  background-color: var(--color-surface-alt);
+}
+
+.carousel {
+  --carousel-arrow-color: #4f74b9;
+  --carousel-arrow-color-hover: var(--color-primary-light);
+
+  position: relative;
+  user-select: none;
+}
+
+.carousel--empty {
+  display: none;
+}
+
+.carousel__stage {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2000 / 525;
+}
+
+.carousel__viewport {
+  position: absolute;
+  inset: 0;
+  touch-action: pan-y;
+}
+
+.carousel__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--duration-slow) var(--ease-standard),
+    visibility 0s linear var(--duration-slow);
+}
+
+.carousel__slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity var(--duration-slow) var(--ease-standard);
+}
+
+.carousel__picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--slide-position, center);
+  pointer-events: none;
+}
+
+.carousel__slide--fallback {
+  display: grid;
+  place-items: center;
+  padding: 2rem 4rem;
+  background: linear-gradient(120deg, var(--color-primary-dark), var(--color-primary) 55%, var(--color-primary-light));
+}
+
+.carousel__fallback-text {
+  max-width: 40rem;
+  color: var(--color-on-primary);
+  font-size: clamp(1rem, 2.6vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.carousel__control {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 4rem;
+  color: var(--carousel-arrow-color);
+  filter: drop-shadow(0 1px 2px rgba(255, 255, 255, 0.45));
+  transform: translateY(-50%);
+  transition:
+    color var(--duration-fast) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
+}
+
+.carousel__control::before {
+  content: "";
+  width: 1.375rem;
+  height: 1.375rem;
+  border-top: 6px solid currentColor;
+  border-left: 6px solid currentColor;
+}
+
+.carousel__control--prev {
+  left: clamp(0.5rem, 5.5vw, 6rem);
+}
+
+.carousel__control--prev::before {
+  transform: translateX(4px) rotate(-45deg);
+}
+
+.carousel__control--next {
+  right: clamp(0.5rem, 5.5vw, 6rem);
+}
+
+.carousel__control--next::before {
+  transform: translateX(-4px) rotate(135deg);
+}
+
+.carousel__control--prev:active {
+  transform: translateY(-50%) translateX(-3px);
+}
+
+.carousel__control--next:active {
+  transform: translateY(-50%) translateX(3px);
+}
+
+.carousel__dots {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.4375rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(6, 22, 45, 0.28);
+  transform: translateX(-50%);
+}
+
+.carousel__dot {
+  position: relative;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.6);
+  transition:
+    width var(--duration-base) var(--ease-standard),
+    background-color var(--duration-base) var(--ease-standard);
+}
+
+.carousel__dot::after {
+  content: "";
+  position: absolute;
+  inset: -0.5rem;
+}
+
+.carousel__dot.is-active {
+  width: 1.5rem;
+  background-color: var(--color-on-primary);
+}
+
+@media (hover: hover) {
+  .carousel__control:hover {
+    color: var(--carousel-arrow-color-hover);
+  }
+
+  .carousel__control--prev:hover {
+    transform: translateY(-50%) translateX(-3px);
+  }
+
+  .carousel__control--next:hover {
+    transform: translateY(-50%) translateX(3px);
+  }
+
+  .carousel__dot:hover {
+    background-color: var(--color-on-primary);
+  }
+}
+
+@media (max-width: 1024px) {
+  .carousel__control {
+    width: 2.25rem;
+    height: 3rem;
+  }
+
+  .carousel__control::before {
+    width: 0.875rem;
+    height: 0.875rem;
+    border-width: 4px;
+  }
+
+  .carousel__dots {
+    bottom: 0.625rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .carousel__stage {
+    aspect-ratio: 2 / 1;
+  }
+
+  .carousel__image {
+    object-position: var(--slide-mobile-position, center);
+  }
+
+  .carousel__control {
+    display: none;
+  }
+
+  .carousel__dots {
+    position: static;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.875rem 0;
+    border-radius: 0;
+    background-color: transparent;
+    transform: none;
+  }
+
+  .carousel__dot {
+    background-color: rgba(11, 59, 112, 0.3);
+  }
+
+  .carousel__dot.is-active {
+    background-color: var(--color-primary);
+  }
+}

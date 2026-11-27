@@ -1,0 +1,18 @@
+.lost-page {
+  display: grid;
+  grid-template-columns: 20rem minmax(0, 1fr);
+  align-items: stretch;
+  min-height: 60vh;
+}
+
+@media (max-width: 1100px) {
+  .lost-page {
+    grid-template-columns: 17.5rem minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .lost-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

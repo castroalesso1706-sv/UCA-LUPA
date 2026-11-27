@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UCALUPA Puntos: acumula puntos en Mercaduca y canjéalos por descuentos en la Cafetería UCA.">
+  <meta name="theme-color" content="#0b3b70">
+  <title>Rewards | Universidad Centroamericana José Simeón Cañas</title>
+
+  <link rel="icon" type="image/webp" href="shared/layout/navbar/images/logo-uca.webp">
+
+  <link rel="stylesheet" href="core/styles/variables.css">
+  <link rel="stylesheet" href="core/styles/reset.css">
+  <link rel="stylesheet" href="core/styles/base.css">
+  <link rel="stylesheet" href="shared/layout/navbar/navbar.css">
+  <link rel="stylesheet" href="shared/layout/footer/footer.css">
+  <link rel="stylesheet" href="shared/components/button/button.css">
+  <link rel="stylesheet" href="shared/components/reveal/reveal.css">
+  <link rel="stylesheet" href="shared/components/icon-badge/icon-badge.css">
+  <link rel="stylesheet" href="shared/components/progress-bar/progress-bar.css">
+  <link rel="stylesheet" href="shared/components/reward-card/reward-card.css">
+  <link rel="stylesheet" href="features/rewards/rewards.css">
+  <link rel="stylesheet" href="features/rewards/hero/hero.css">
+  <link rel="stylesheet" href="features/rewards/how-it-works/how-it-works.css">
+  <link rel="stylesheet" href="features/rewards/catalog/catalog.css">
+  <link rel="stylesheet" href="features/rewards/levels/levels.css">
+  <link rel="stylesheet" href="features/rewards/join/join.css">
+
+  <script type="module" src="shared/layout/navbar/navbar.js"></script>
+  <script type="module" src="shared/layout/footer/footer.js"></script>
+  <script type="module" src="features/rewards/rewards.js"></script>
+</head>
+<body>
+  <header class="site-header" data-navbar></header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="rewards-hero" aria-labelledby="rewards-hero-title">
+      <div class="rewards-hero__inner container">
+        <div class="rewards-hero__content">
+          <h1 class="rewards-hero__title" id="rewards-hero-title">
+            Gana <span class="rewards-hero__highlight">descuentos</span> en Mercaduca y en la cafetería para que puedas canjearlo
+          </h1>
+          <p class="rewards-hero__text">
+            Con UCALUPA Puntos, cada estrellita que acumulas en Mercaduca se convierte en 10 puntos para pagar menos por tu café, tu té o tu pan dulce.
+          </p>
+          <div class="rewards-hero__actions">
+            <a class="button button--primary" href="mi-perfil.html">Mi perfil</a>
+            <a class="button button--light">Ya tengo cuenta</a>
+          </div>
+          <p class="rewards-hero__note">Gratis con tu carné UCA vigente: estudiantes, docentes y personal.</p>
+        </div>
+        <article class="points-card" aria-label="Saldo de UCALUPA Puntos" data-points-card></article>
+      </div>
+    </section>
+
+    <section class="rewards-section" id="como-funciona" aria-labelledby="rewards-steps-title">
+      <div class="container">
+        <header class="rewards-heading">
+          <p class="rewards-heading__eyebrow">Cómo funciona</p>
+          <h2 class="rewards-heading__title" id="rewards-steps-title">Así de fácil sumas y canjeas</h2>
+          <p class="rewards-heading__subtitle">Sin cupones de papel: tu usuario guarda tus puntos y tu código.</p>
+        </header>
+        <ol class="steps" data-rewards-steps></ol>
+      </div>
+    </section>
+
+    <section class="rewards-section catalog" aria-labelledby="rewards-catalog-title">
+      <div class="container">
+        <header class="rewards-heading rewards-heading--inverse">
+          <p class="rewards-heading__eyebrow">Cafetería UCA</p>
+          <h2 class="rewards-heading__title" id="rewards-catalog-title">Tus puntos, en descuentos</h2>
+          <p class="rewards-heading__subtitle">Elige tu recompensa y muestra tu QR en caja, una recompensa por compra.</p>
+        </header>
+        <ul class="catalog__list" data-rewards-catalog></ul>
+        <p class="catalog__note">Las recompensas son válidas en la Cafetería UCA presentando tu código QR, no acumulables con otras promociones.</p>
+      </div>
+    </section>
+
+    <section class="rewards-section" aria-labelledby="rewards-levels-title">
+      <div class="container">
+        <header class="rewards-heading">
+          <p class="rewards-heading__eyebrow">Niveles</p>
+          <h2 class="rewards-heading__title" id="rewards-levels-title">Sube de nivel, gana más</h2>
+          <p class="rewards-heading__subtitle">Tu nivel se calcula con los puntos que sumas en los últimos 12 meses.</p>
+        </header>
+        <ul class="levels__list" data-rewards-levels></ul>
+      </div>
+    </section>
+
+    <section class="rewards-join" aria-labelledby="rewards-join-title">
+      <div class="container">
+        <h2 class="rewards-join__title" id="rewards-join-title">Tu próxima compra ya suma</h2>
+        <p class="rewards-join__text">Únete gratis con tu carné UCA y empieza a ganar puntos hoy.</p>
+        <a class="button button--accent rewards-join__action">Crear mi cuenta</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+</body>
+</html>

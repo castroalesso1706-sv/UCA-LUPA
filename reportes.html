@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reportes UCA: informa problemas del campus y gestiona objetos perdidos en la Universidad Centroamericana José Simeón Cañas.">
+  <meta name="theme-color" content="#0b3b70">
+  <title>Reportes | Universidad Centroamericana José Simeón Cañas</title>
+
+  <link rel="icon" type="image/webp" href="shared/layout/navbar/images/logo-uca.webp">
+
+  <link rel="stylesheet" href="core/styles/variables.css">
+  <link rel="stylesheet" href="core/styles/reset.css">
+  <link rel="stylesheet" href="core/styles/base.css">
+  <link rel="stylesheet" href="shared/layout/navbar/navbar.css">
+  <link rel="stylesheet" href="shared/layout/footer/footer.css">
+  <link rel="stylesheet" href="shared/components/button/button.css">
+  <link rel="stylesheet" href="shared/components/reveal/reveal.css">
+  <link rel="stylesheet" href="shared/components/section-title/section-title.css">
+  <link rel="stylesheet" href="features/reports/hero/hero.css">
+  <link rel="stylesheet" href="features/reports/overview/overview.css">
+
+  <script type="module" src="shared/layout/navbar/navbar.js"></script>
+  <script type="module" src="shared/layout/footer/footer.js"></script>
+  <script type="module" src="features/reports/reports.js"></script>
+</head>
+<body>
+  <header class="site-header" data-navbar></header>
+
+  <main id="main-content" tabindex="-1">
+    <h1 class="visually-hidden">Reportes</h1>
+
+    <section class="reports-hero" aria-label="UCA LUPA Reportes">
+      <img
+        class="reports-hero__image"
+        src="features/reports/hero/images/reportes-banner.webp"
+        width="1795"
+        height="467"
+        alt="Reportes: «Una pista tuya puede devolver una sonrisa.»"
+        fetchpriority="high"
+      >
+    </section>
+
+    <section class="reports-overview" aria-labelledby="reports-overview-title">
+      <div class="container">
+        <h2 class="section-title" id="reports-overview-title">Reportes UCA</h2>
+        <div class="reports-overview__grid" data-reports-overview></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+</body>
+</html>

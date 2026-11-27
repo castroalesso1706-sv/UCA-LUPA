@@ -1,0 +1,64 @@
+[
+  {
+    "id": "reportes-generales",
+    "tone": "navy",
+    "title": "Reportes generales UCA",
+    "subtitle": "Problemas del campus",
+    "href": "reportar.html",
+    "image": "../images/reportes-generales.webp",
+    "imageAlt": "Técnico de mantenimiento con casco y cable en las instalaciones del campus",
+    "intro": [
+      { "text": "El apartado de " },
+      { "text": "Reportes Generales: Problemas del Campus", "style": "strong" },
+      { "text": " está diseñado como un canal directo y accesible para que la comunidad universitaria informe sobre incidencias, fallas o situaciones que afecten el buen funcionamiento, la seguridad y el bienestar dentro de las instalaciones de la Universidad Centroamericana José Simeón Cañas (UCA)." }
+    ],
+    "lead": "A través de esta sección, los usuarios pueden notificar de manera rápida y estructurada aspectos relacionados con:",
+    "items": [
+      {
+        "term": "Infraestructura y mantenimiento",
+        "description": "Desperfectos en aulas, mobiliario, iluminación, sanitarios, zonas verdes o áreas comunes."
+      },
+      {
+        "term": "Servicios y tecnología",
+        "description": "Fallas en la conectividad Wi-Fi, equipos audiovisuales o plataformas de apoyo en el campus."
+      },
+      {
+        "term": "Limpieza y salubridad",
+        "description": "Acumulación de residuos, derrames o áreas que requieran atención higiénica inmediata."
+      },
+      {
+        "term": "Seguridad y convivencia",
+        "description": "Situaciones de riesgo, obstrucción de accesos, problemas de estacionamiento o cualquier eventualidad que requiera intervención de vigilancia o gestión institucional."
+      }
+    ]
+  },
+  {
+    "id": "objetos-perdidos",
+    "tone": "orange",
+    "title": "Objetos perdidos",
+    "subtitle": "Buscar, reportar y entregar",
+    "href": "objetos-perdidos.html",
+    "image": "../images/objetos-perdidos.webp",
+    "imageAlt": "Llaves, cámara, lentes de sol y billetera sobre una superficie",
+    "intro": [
+      { "text": "El apartado de " },
+      { "text": "Objetos Perdidos: Buscar, Reportar y Entregar", "style": "strong" },
+      { "text": " funciona como un punto centralizado de apoyo solidario para que la comunidad universitaria recupere pertenencias extraviadas dentro de las instalaciones de la UCA, coordinando las acciones entre los usuarios y la Unidad de Vigilancia." }
+    ],
+    "lead": "A través de esta sección se gestionan tres acciones fundamentales:",
+    "items": [
+      {
+        "term": "Buscar",
+        "description": "Permite consultar el registro de artículos encontrados en las distintas áreas del campus (aulas, bibliotecas, cafeterías o zonas comunes) para verificar si una pertenencia extraviada ya ha sido resguardada y conocer el punto exacto donde reclamarla, como las casetas de vigilancia o la oficina de la Unidad de Vigilancia."
+      },
+      {
+        "term": "Reportar",
+        "description": "Brinda un espacio para que quienes hayan perdido algún objeto (documentos, dispositivos electrónicos, llaves, útiles o accesorios) registren una alerta detallando las características del artículo, la fecha y el lugar aproximado del extravío, facilitando su identificación."
+      },
+      {
+        "term": "Entregar",
+        "description": "Orienta y registra la devolución de objetos encontrados por estudiantes, docentes o visitantes, promoviendo la honestidad y asegurando que los artículos sean canalizados formalmente hacia el personal de seguridad del campus para su debido resguardo hasta encontrar a su dueño."
+      }
+    ]
+  }
+]

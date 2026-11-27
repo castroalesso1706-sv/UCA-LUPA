@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "name": "Termo Owala negro",
+    "color": { "label": "Negro", "swatch": "#111111" },
+    "location": "ceditec",
+    "category": "hidratacion",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/termo-owala.webp"
+  },
+  {
+    "id": 2,
+    "name": "Cubo rubik",
+    "color": { "label": "Multicolor", "swatch": "conic-gradient(#e53935 0 25%, #fdd835 0 50%, #43a047 0 75%, #1e88e5 0)" },
+    "location": "entrada-principal",
+    "category": "juguetes",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/cubo-rubik.webp"
+  },
+  {
+    "id": 3,
+    "name": "Llaves de casa",
+    "color": { "label": "Gris", "swatch": "#8a8f98" },
+    "location": "crai",
+    "category": "llaves",
+    "faculty": "ciencias-sociales-humanidades",
+    "image": "../images/llaves-de-casa.webp"
+  },
+  {
+    "id": 4,
+    "name": "Estuche",
+    "color": { "label": "Verde", "swatch": "#3aa845" },
+    "location": "icas",
+    "category": "utiles",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/estuche-pez.webp"
+  },
+  {
+    "id": 5,
+    "name": "Termo Stanley",
+    "color": { "label": "Rosado", "swatch": "#f4c6cf" },
+    "location": "aulas-a",
+    "category": "hidratacion",
+    "faculty": "ciencias-economicas-empresariales",
+    "image": "../images/termo-stanley.webp"
+  },
+  {
+    "id": 6,
+    "name": "Calculadora",
+    "color": { "label": "Negro", "swatch": "#111111" },
+    "location": "edificio-francisco-andres-escobar",
+    "category": "utiles",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/calculadora.webp"
+  },
+  {
+    "id": 7,
+    "name": "Reloj de pulsera",
+    "color": { "label": "Café", "swatch": "#6b4226" },
+    "location": "edificio-ignacio-martin-baro",
+    "category": "ropa-accesorios",
+    "faculty": "ciencias-sociales-humanidades",
+    "image": "../images/reloj.webp"
+  },
+  {
+    "id": 8,
+    "name": "Carnet",
+    "color": { "label": "Blanco", "swatch": "#ffffff" },
+    "location": "aulas-b",
+    "category": "documentos",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/carnet.webp"
+  },
+  {
+    "id": 9,
+    "name": "Billetera",
+    "color": { "label": "Café", "swatch": "#6b4226" },
+    "location": "crai",
+    "category": "ropa-accesorios",
+    "faculty": "ciencias-economicas-empresariales",
+    "image": "../images/billetera.webp"
+  },
+  {
+    "id": 10,
+    "name": "iPad",
+    "color": { "label": "Celeste", "swatch": "#a9cbe6" },
+    "location": "ceditec",
+    "category": "electronicos",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/ipad.webp"
+  },
+  {
+    "id": 11,
+    "name": "Peine",
+    "color": { "label": "Aqua", "swatch": "#2fd3d0" },
+    "location": "aulas-c",
+    "category": "otros",
+    "faculty": "postgrados",
+    "image": "../images/peine.webp"
+  },
+  {
+    "id": 12,
+    "name": "Mouse Lenovo",
+    "color": { "label": "Blanco", "swatch": "#ffffff" },
+    "location": "auditorio-ignacio-ellacuria",
+    "category": "electronicos",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/mouse-lenovo.webp"
+  },
+  {
+    "id": 13,
+    "name": "Bolso de mano",
+    "color": { "label": "Café", "swatch": "#5a3a24" },
+    "location": "aulas-b",
+    "category": "mochilas",
+    "faculty": "ciencias-sociales-humanidades",
+    "image": "../images/bolso-de-mano.webp"
+  },
+  {
+    "id": 14,
+    "name": "Cargador de laptop",
+    "color": { "label": "Negro", "swatch": "#111111" },
+    "location": "crai",
+    "category": "electronicos",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/cargador-laptop.webp"
+  },
+  {
+    "id": 15,
+    "name": "Anillo de graduación",
+    "color": { "label": "Dorado", "swatch": "#d4a72c" },
+    "location": "auditorio-ignacio-ellacuria",
+    "category": "ropa-accesorios",
+    "faculty": "postgrados",
+    "image": "../images/anillo-graduacion.webp"
+  },
+  {
+    "id": 16,
+    "name": "Bocina JBL",
+    "color": { "label": "Negro", "swatch": "#111111" },
+    "location": "aulas-a",
+    "category": "electronicos",
+    "faculty": "ingenieria-arquitectura",
+    "image": "../images/bocina-jbl.webp"
+  },
+  {
+    "id": 17,
+    "name": "Ukulele",
+    "color": { "label": "Café", "swatch": "#8b5a2b" },
+    "location": "icas",
+    "category": "instrumentos",
+    "faculty": "ciencias-sociales-humanidades",
+    "image": "../images/ukulele.webp"
+  }
+]

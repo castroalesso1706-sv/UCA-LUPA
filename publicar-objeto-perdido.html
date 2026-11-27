@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Publica un objeto encontrado en el campus de la UCA para ayudar a devolverlo a su dueño.">
+  <meta name="theme-color" content="#0b3b70">
+  <title>Publicar objeto encontrado | Universidad Centroamericana José Simeón Cañas</title>
+
+  <link rel="icon" type="image/webp" href="shared/layout/navbar/images/logo-uca.webp">
+
+  <link rel="stylesheet" href="core/styles/variables.css">
+  <link rel="stylesheet" href="core/styles/reset.css">
+  <link rel="stylesheet" href="core/styles/base.css">
+  <link rel="stylesheet" href="shared/layout/navbar/navbar.css">
+  <link rel="stylesheet" href="shared/layout/footer/footer.css">
+  <link rel="stylesheet" href="shared/components/button/button.css">
+  <link rel="stylesheet" href="shared/components/form-field/form-field.css">
+  <link rel="stylesheet" href="shared/components/custom-select/custom-select.css">
+  <link rel="stylesheet" href="shared/components/date-picker/date-picker.css">
+  <link rel="stylesheet" href="shared/components/image-upload/image-upload.css">
+  <link rel="stylesheet" href="features/reports/hero/hero.css">
+  <link rel="stylesheet" href="features/reports/form-switch/form-switch.css">
+  <link rel="stylesheet" href="features/reports/receipt/receipt.css">
+  <link rel="stylesheet" href="features/reports/form-flow/form-flow.css">
+
+  <script type="module" src="shared/layout/navbar/navbar.js"></script>
+  <script type="module" src="shared/layout/footer/footer.js"></script>
+  <script type="module" src="features/reports/publish-lost-item.js"></script>
+</head>
+<body>
+  <header class="site-header" data-navbar></header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="reports-hero" aria-label="UCA LUPA Reportes">
+      <img
+        class="reports-hero__image"
+        src="features/reports/hero/images/reportes-banner.webp"
+        width="1795"
+        height="467"
+        alt="Reportes: «Una pista tuya puede devolver una sonrisa.»"
+        fetchpriority="high"
+      >
+    </section>
+
+    <section class="publish" aria-labelledby="publish-title" data-publish>
+      <div class="publish__inner container">
+        <nav class="form-switch" aria-label="Tipo de reporte">
+          <a class="form-switch__link" href="reportar.html">Crear reportes</a>
+          <a class="form-switch__link" href="publicar-objeto-perdido.html" aria-current="page">Objeto perdido</a>
+        </nav>
+
+        <div data-form-view>
+          <header class="publish__header">
+            <h1 class="publish__title" id="publish-title">Publicar Objeto Encontrado</h1>
+            <p class="publish__subtitle">Adjunte una fotografía y proporcione los datos para ayudar a devolverlo a su dueño.</p>
+          </header>
+
+          <form class="publish-form" novalidate data-report-form>
+            <div class="form-field publish-form__full" data-field="photos">
+              <p class="form-field__label" id="field-photos-label">Fotografía del objeto<span class="form-field__required" aria-hidden="true">*</span></p>
+              <div data-control="photos"></div>
+            </div>
+
+            <div class="form-field publish-form__full" data-field="title">
+              <label class="form-field__label" for="field-title">Título del objeto<span class="form-field__required" aria-hidden="true">*</span></label>
+              <input class="form-control" id="field-title" name="title" type="text" autocomplete="off" maxlength="120" required placeholder="Ej. Calculadora Casio FX-991EX, Termo azul, Llaves de auto">
+            </div>
+
+            <div class="form-field" data-field="location">
+              <p class="form-field__label" id="field-location-label">Lugar / Facultad de hallazgo<span class="form-field__required" aria-hidden="true">*</span></p>
+              <div data-control="location"></div>
+            </div>
+
+            <div class="form-field" data-field="date">
+              <p class="form-field__label" id="field-date-label">Fecha del hallazgo<span class="form-field__required" aria-hidden="true">*</span></p>
+              <div data-control="date"></div>
+            </div>
+
+            <div class="form-field publish-form__full" data-field="description">
+              <label class="form-field__label" for="field-description">Descripción y estado del objeto<span class="form-field__required" aria-hidden="true">*</span></label>
+              <textarea class="form-control" id="field-description" name="description" rows="3" maxlength="800" required placeholder="Describa el color, marca, detalles particulares o el estado en que se encontró..."></textarea>
+            </div>
+
+            <div class="form-field publish-form__full" data-field="color">
+              <p class="form-field__label" id="field-color-label">Color<span class="form-field__required" aria-hidden="true">*</span></p>
+              <div data-control="color"></div>
+            </div>
+
+            <div class="form-field publish-form__full" data-field="storage">
+              <p class="form-field__label" id="field-storage-label">¿Dónde se dejó guardado el objeto?<span class="form-field__required" aria-hidden="true">*</span></p>
+              <div data-control="storage"></div>
+            </div>
+
+            <div class="publish-form__actions publish-form__full">
+              <button class="form-submit" type="submit" data-submit>
+                <span data-submit-label>Publicar Objeto en el Campus</span>
+              </button>
+            </div>
+
+            <p class="visually-hidden" role="status" data-form-status></p>
+          </form>
+        </div>
+
+        <div class="receipt" hidden data-success-view></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+</body>
+</html>

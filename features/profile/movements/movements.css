@@ -1,0 +1,127 @@
+.movements {
+  grid-area: movements;
+}
+
+.movements__table-wrapper {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 6px 18px rgba(12, 26, 61, 0.06);
+}
+
+.movements__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.movements__row + .movements__row {
+  border-top: 1px solid var(--color-border);
+}
+
+.movements__row {
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.movements__cell {
+  padding: 1rem 1.25rem;
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  vertical-align: middle;
+}
+
+.movements__cell--date {
+  width: 5.5rem;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.movements__cell--channel {
+  width: 8.5rem;
+}
+
+.movements__cell--points {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.movements__channel {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.movements__channel--mercaduca {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.movements__channel--cafeteria {
+  background-color: var(--color-primary-night);
+  color: var(--color-yellow);
+}
+
+.movements__points {
+  font-size: 1.125rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.movements__points--earned {
+  color: var(--color-primary);
+}
+
+.movements__points--spent {
+  color: var(--color-text-soft);
+  font-weight: 400;
+}
+
+@media (hover: hover) {
+  .movements__row:hover {
+    background-color: #f7f9fc;
+  }
+}
+
+@media (max-width: 640px) {
+  .movements__table,
+  .movements__table tbody {
+    display: block;
+  }
+
+  .movements__row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      "date channel points"
+      "description description points";
+    align-items: center;
+    gap: 0.375rem 0.75rem;
+    padding: 0.875rem 1rem;
+  }
+
+  .movements__cell {
+    padding: 0;
+  }
+
+  .movements__cell--date {
+    grid-area: date;
+    width: auto;
+  }
+
+  .movements__cell--channel {
+    grid-area: channel;
+    width: auto;
+  }
+
+  .movements__cell--description {
+    grid-area: description;
+    font-size: 0.875rem;
+  }
+
+  .movements__cell--points {
+    grid-area: points;
+  }
+}

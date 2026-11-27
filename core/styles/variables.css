@@ -1,0 +1,68 @@
+:root {
+  --color-primary: #0b3b70;
+  --color-primary-dark: #082c55;
+  --color-primary-light: #2463a8;
+  --color-primary-soft: #eaf0f7;
+  --color-on-primary: #ffffff;
+  --color-neutral: #6d6e71;
+  --color-neutral-dark: #55565a;
+  --color-text: #2b2b2b;
+  --color-text-strong: #111111;
+  --color-text-muted: #6b7280;
+  --color-text-soft: #4a4a4a;
+  --color-link: #2f6fbf;
+  --color-link-hover: #0b3b70;
+  --color-link-on-dark: #8ab9f5;
+  --color-link-on-dark-hover: #c4dcfb;
+  --color-accent: #e5721e;
+  --color-surface: #ffffff;
+  --color-surface-alt: #ebebeb;
+  --color-border: #dde2e8;
+  --color-line: #c9cdd2;
+  --color-panel: #e8e8e8;
+  --color-tab: #9b9b9b;
+  --color-focus: #f4a100;
+  --color-overlay: rgba(6, 22, 45, 0.55);
+  --color-primary-deep: #10264f;
+  --color-primary-night: #0c1a3d;
+  --color-yellow: #ffc400;
+  --color-gold: #d9aa2b;
+  --color-gold-light: #e8bd45;
+  --color-gold-soft: #fbe7a6;
+  --color-orange: #e8901c;
+  --color-orange-dark: #c97810;
+  --color-success: #2fa84f;
+  --color-success-dark: #258a40;
+  --color-danger: #c23a3a;
+  --color-icon-teal: #7cbfca;
+
+  --font-family-base: Arial, Helvetica, sans-serif;
+
+  --container-width: 75rem;
+  --container-narrow-width: 62rem;
+  --container-wide-width: 90rem;
+  --container-padding: 1.25rem;
+
+  --topbar-height: 2.625rem;
+  --navbar-height: 8.5rem;
+  --navbar-height-mobile: 4.25rem;
+
+  --radius-sm: 3px;
+  --radius-sm-plus: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(11, 59, 112, 0.08);
+  --shadow-lg: -12px 0 32px rgba(6, 22, 45, 0.22);
+
+  --duration-fast: 180ms;
+  --duration-base: 300ms;
+  --duration-slow: 700ms;
+  --duration-reveal: 900ms;
+  --reveal-stagger: 140ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-emphasized: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --z-header: 100;
+  --z-drawer: 200;
+}

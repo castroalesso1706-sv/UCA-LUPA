@@ -1,0 +1,201 @@
+.receipt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 1rem 1.5rem;
+  text-align: center;
+  animation: receipt-in var(--duration-reveal) var(--ease-emphasized);
+}
+
+.receipt:focus {
+  outline: none;
+}
+
+.receipt__icon {
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-success);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--color-success) 35%, transparent);
+  animation: receipt-pop 600ms var(--ease-emphasized) 150ms both;
+}
+
+.receipt__icon::before {
+  content: "";
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: var(--color-on-primary);
+  -webkit-mask: url("images/icon-success.svg") center / contain no-repeat;
+  mask: url("images/icon-success.svg") center / contain no-repeat;
+}
+
+.receipt__title {
+  margin-top: 1.25rem;
+  color: var(--color-text-strong);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.receipt__text {
+  max-width: 26rem;
+  margin-top: 0.625rem;
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.receipt__card {
+  width: 100%;
+  max-width: 22rem;
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 10px 28px rgba(12, 26, 61, 0.08);
+  text-align: left;
+}
+
+.receipt__folio {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.receipt__folio-label,
+.receipt__detail-label {
+  color: var(--color-text-soft);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.receipt__folio-value {
+  padding: 0.375rem 0.625rem;
+  border-radius: var(--radius-sm-plus);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.receipt__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-block: 1rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.receipt__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.8125rem;
+}
+
+.receipt__term {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-soft);
+}
+
+.receipt__term::before {
+  content: "";
+  flex-shrink: 0;
+  width: 1.125rem;
+  height: 1.125rem;
+  background-color: var(--color-text-soft);
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.receipt__term--date::before {
+  -webkit-mask-image: url("images/icon-clock.svg");
+  mask-image: url("images/icon-clock.svg");
+}
+
+.receipt__term--student::before {
+  -webkit-mask-image: url("images/icon-id-card.svg");
+  mask-image: url("images/icon-id-card.svg");
+}
+
+.receipt__term--carnet::before {
+  -webkit-mask-image: url("images/icon-graduation.svg");
+  mask-image: url("images/icon-graduation.svg");
+}
+
+.receipt__term--faculty::before {
+  -webkit-mask-image: url("images/icon-building.svg");
+  mask-image: url("images/icon-building.svg");
+}
+
+.receipt__value {
+  color: var(--color-primary-deep);
+  font-weight: 700;
+  text-align: right;
+}
+
+.receipt__detail {
+  padding-top: 0.875rem;
+}
+
+.receipt__detail-value {
+  margin-top: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  font-size: 0.8125rem;
+}
+
+.receipt__action {
+  margin-top: 1.75rem;
+  min-width: 14rem;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+@media (hover: hover) {
+  .receipt__action:hover {
+    background-color: var(--color-primary-light);
+  }
+}
+
+@keyframes receipt-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes receipt-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

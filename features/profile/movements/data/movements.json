@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "date": "2026-11-20",
+    "channel": { "id": "mercaduca", "label": "Mercaduca" },
+    "description": "Compra de $4.50",
+    "points": 47
+  },
+  {
+    "id": 2,
+    "date": "2026-11-19",
+    "channel": { "id": "cafeteria", "label": "Cafetería" },
+    "description": "10 % de descuento en bebida",
+    "points": -150
+  },
+  {
+    "id": 3,
+    "date": "2026-11-17",
+    "channel": { "id": "mercaduca", "label": "Mercaduca" },
+    "description": "Compra de $7.20",
+    "points": 76
+  },
+  {
+    "id": 4,
+    "date": "2026-11-14",
+    "channel": { "id": "mercaduca", "label": "Mercaduca" },
+    "description": "Compra de $12.00",
+    "points": 126
+  },
+  {
+    "id": 5,
+    "date": "2026-11-12",
+    "channel": { "id": "cafeteria", "label": "Cafetería" },
+    "description": "Bebida del día gratis",
+    "points": -500
+  }
+]

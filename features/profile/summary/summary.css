@@ -1,0 +1,155 @@
+.balance-card {
+  grid-area: balance;
+  padding: 1.75rem;
+  border-radius: 0.875rem;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: 0 16px 36px rgba(11, 59, 112, 0.22);
+}
+
+.balance-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.balance-card__icon {
+  --icon-badge-size: 2.25rem;
+}
+
+.balance-card__icon::before {
+  -webkit-mask: url("images/icon-lupa.svg") center / contain no-repeat;
+  mask: url("images/icon-lupa.svg") center / contain no-repeat;
+}
+
+.balance-card__title {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.balance-card__amount {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.balance-card__value {
+  color: var(--color-yellow);
+  font-size: 3.25rem;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.balance-card__unit {
+  font-size: 1.125rem;
+}
+
+.balance-card__progress {
+  --progress-bar-height: 0.75rem;
+
+  margin-top: 1.25rem;
+}
+
+.balance-card__goal {
+  margin-top: 0.875rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.875rem;
+}
+
+.balance-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.tier-card {
+  grid-area: tier;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 6px 18px rgba(12, 26, 61, 0.06);
+}
+
+.tier-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.tier-card__title {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--color-primary-deep);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.tier-card__badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.tier-card__period {
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+}
+
+.tier-card__progress {
+  margin-top: 1.25rem;
+}
+
+.tier-card__scale {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.625rem;
+  color: var(--color-primary);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.tier-card__current {
+  font-variant-numeric: tabular-nums;
+}
+
+.tier-card__target {
+  color: var(--color-text-soft);
+  font-weight: 400;
+}
+
+.tier-card__hint {
+  margin-top: 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 560px) {
+  .balance-card {
+    padding: 1.375rem;
+  }
+
+  .balance-card__value {
+    font-size: 2.75rem;
+  }
+
+  .balance-card__actions .button {
+    flex: 1 1 auto;
+  }
+
+  .tier-card {
+    padding: 1.25rem;
+  }
+}

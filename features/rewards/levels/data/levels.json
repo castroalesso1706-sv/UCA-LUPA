@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lupa",
+    "name": "Lupa",
+    "range": "0 – 499 puntos al año",
+    "featured": false,
+    "benefits": [
+      "10 puntos por cada $1 en Mercaduca",
+      "Descuentos en cafetería desde 150 puntos",
+      "Tu código QR personal"
+    ]
+  },
+  {
+    "id": "buho",
+    "name": "Búho",
+    "range": "500 – 1,499 puntos al año",
+    "featured": false,
+    "benefits": [
+      "Todo lo de Lupa",
+      "+5 % de puntos extra por compra",
+      "Promociones de temporada anticipadas"
+    ]
+  },
+  {
+    "id": "buho-dorado",
+    "name": "Búho Dorado",
+    "range": "1,500 puntos o más al año",
+    "featured": true,
+    "benefits": [
+      "Todo lo de Búho",
+      "+10 % de puntos extra por compra",
+      "Bebida gratis en tu cumpleaños"
+    ]
+  }
+]

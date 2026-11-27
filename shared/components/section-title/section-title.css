@@ -1,0 +1,33 @@
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.875rem;
+  margin-bottom: 2rem;
+  color: var(--color-primary);
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2px;
+  background-color: var(--color-line);
+}
+
+@media (max-width: 640px) {
+  .section-title {
+    gap: 0.625rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title::before,
+  .section-title::after {
+    width: 1.5rem;
+  }
+}

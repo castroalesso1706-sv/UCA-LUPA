@@ -1,0 +1,13 @@
+[
+  { "id": "equipo", "label": "Artículos de equipo", "icon": "../sidebar/images/icon-equipment.svg" },
+  { "id": "electronicos", "label": "Electrónicos", "icon": "../sidebar/images/icon-electronics.svg" },
+  { "id": "instrumentos", "label": "Instrumentos musicales", "icon": "../sidebar/images/icon-music.svg" },
+  { "id": "juguetes", "label": "Juguetes y juegos", "icon": "../sidebar/images/icon-toys.svg" },
+  { "id": "ropa-accesorios", "label": "Ropa / Accesorios", "icon": "../sidebar/images/icon-clothes.svg" },
+  { "id": "utiles", "label": "Útiles y papelería", "icon": "../sidebar/images/icon-supplies.svg" },
+  { "id": "hidratacion", "label": "Hidratación y comida", "icon": "../sidebar/images/icon-hydration.svg" },
+  { "id": "llaves", "label": "Llaves", "icon": "../sidebar/images/icon-keys.svg" },
+  { "id": "documentos", "label": "Documentos y carnés", "icon": "../sidebar/images/icon-documents.svg" },
+  { "id": "mochilas", "label": "Mochilas y bolsos", "icon": "../sidebar/images/icon-bags.svg" },
+  { "id": "otros", "label": "Otros", "icon": "../sidebar/images/icon-others.svg" }
+]

@@ -1,0 +1,354 @@
+.lost-sidebar {
+  --lost-sidebar-surface: #efefef;
+  --lost-sidebar-hover: #e3e3e3;
+  --lost-sidebar-inset: 1.25rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  background-color: var(--color-surface);
+}
+
+.lost-sidebar__title-block {
+  padding: 1.25rem var(--lost-sidebar-inset);
+  background-color: var(--color-primary);
+}
+
+.lost-sidebar__title {
+  color: var(--color-on-primary);
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.lost-sidebar__block {
+  padding: 1.125rem var(--lost-sidebar-inset);
+  background-color: var(--lost-sidebar-surface);
+}
+
+.lost-sidebar__nav {
+  flex: 1;
+  padding-inline: 0;
+  padding-bottom: 1.5rem;
+}
+
+.lost-search {
+  position: relative;
+}
+
+.lost-search__icon {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--color-text-muted);
+  transform: translateY(-50%);
+  -webkit-mask: url("images/icon-search.svg") center / contain no-repeat;
+  mask: url("images/icon-search.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+
+.lost-search__input {
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 1rem 0 2.625rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  transition:
+    border-color var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.lost-search__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.lost-search__input:focus {
+  border-color: var(--color-primary-light);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(36, 99, 168, 0.18);
+}
+
+.lost-faculty__heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-soft);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.lost-faculty__icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--color-text-soft);
+  -webkit-mask: url("images/icon-graduation.svg") center / contain no-repeat;
+  mask: url("images/icon-graduation.svg") center / contain no-repeat;
+}
+
+.lost-faculty__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.375rem;
+  color: var(--color-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.lost-faculty__toggle::after,
+.lost-filters__toggle::after,
+.lost-menu__item--toggle::after {
+  content: "";
+  flex-shrink: 0;
+  border-top: 5px solid currentColor;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.lost-faculty__toggle[aria-expanded="true"]::after,
+.lost-filters__toggle[aria-expanded="true"]::after,
+.lost-menu__item--toggle[aria-expanded="true"]::after {
+  transform: rotate(180deg);
+}
+
+.lost-faculty__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  margin-top: 0.625rem;
+}
+
+.lost-faculty__option {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0.375rem 0.5rem;
+  border-radius: var(--radius-sm-plus);
+  color: var(--color-text);
+  font-size: 0.875rem;
+  line-height: 1.35;
+  text-align: left;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.lost-faculty__option.is-active {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: 700;
+}
+
+.lost-faculty__option:disabled {
+  color: #9a9a9a;
+  cursor: not-allowed;
+}
+
+.lost-sidebar__heading {
+  padding-inline: var(--lost-sidebar-inset);
+  margin-bottom: 0.75rem;
+}
+
+.lost-sidebar__menu-toggle {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  color: var(--color-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: default;
+}
+
+.lost-sidebar__menu-current {
+  display: none;
+}
+
+.lost-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  width: 100%;
+  padding: 0.5rem var(--lost-sidebar-inset);
+  color: #333333;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-align: left;
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+.lost-menu__item--toggle::after {
+  margin-left: -0.375rem;
+}
+
+.lost-menu__icon {
+  --icon-badge-size: 2.125rem;
+}
+
+.lost-menu__icon--home::before {
+  -webkit-mask: url("images/icon-home.svg") center / contain no-repeat;
+  mask: url("images/icon-home.svg") center / contain no-repeat;
+}
+
+.lost-menu__icon--filter::before {
+  -webkit-mask: url("images/icon-filter.svg") center / contain no-repeat;
+  mask: url("images/icon-filter.svg") center / contain no-repeat;
+}
+
+.lost-menu__item.is-active {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.lost-menu__item.is-active .lost-menu__icon {
+  --icon-badge-background: var(--color-surface);
+  --icon-badge-color: var(--color-primary);
+}
+
+.lost-filters {
+  padding: 0.5rem var(--lost-sidebar-inset) 0.75rem calc(var(--lost-sidebar-inset) + 1.25rem);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.lost-filters__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding-block: 0.25rem;
+  color: var(--color-primary);
+  font-size: 0.9375rem;
+}
+
+.lost-filters__list {
+  margin-bottom: 0.375rem;
+}
+
+.lost-filters__toggle--static {
+  margin-top: 0.25rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-border);
+  width: 100%;
+  cursor: default;
+}
+
+.lost-filters__option {
+  display: block;
+  width: 100%;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm-plus);
+  color: #333333;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  text-align: left;
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+.lost-filters__option.is-active {
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.lost-sidebar__create {
+  display: flex;
+  margin: 1.25rem var(--lost-sidebar-inset) 0;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.lost-sidebar__create::before {
+  content: "+";
+  font-size: 1.125rem;
+  line-height: 1;
+}
+
+@media (hover: hover) {
+  .lost-faculty__option:not(:disabled):not(.is-active):hover,
+  .lost-filters__option:not(.is-active):hover {
+    background-color: var(--lost-sidebar-hover);
+  }
+
+  .lost-menu__item:not(.is-active):hover {
+    background-color: var(--lost-sidebar-hover);
+    color: var(--color-primary);
+  }
+
+  .lost-sidebar__create:hover {
+    background-color: var(--color-primary-light);
+  }
+}
+
+@media (max-width: 860px) {
+  .lost-sidebar {
+    gap: 0.25rem;
+  }
+
+  .lost-sidebar__title-block {
+    padding-block: 1rem;
+  }
+
+  .lost-sidebar__title {
+    font-size: 1.5rem;
+  }
+
+  .lost-sidebar__block {
+    padding-block: 0.875rem;
+  }
+
+  .lost-sidebar__nav {
+    padding-bottom: 1rem;
+  }
+
+  .lost-sidebar__heading {
+    margin-bottom: 0;
+  }
+
+  .lost-sidebar__menu-toggle {
+    align-items: center;
+    font-size: 1.25rem;
+    cursor: pointer;
+  }
+
+  .lost-sidebar__menu-current {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    font-size: 0.8125rem;
+  }
+
+  .lost-sidebar__menu-current::after {
+    content: "";
+    border-top: 5px solid currentColor;
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+    transition: transform var(--duration-fast) var(--ease-standard);
+  }
+
+  .lost-sidebar__nav:not(.is-collapsed) .lost-sidebar__menu-current::after {
+    transform: rotate(180deg);
+  }
+
+  .lost-sidebar__nav:not(.is-collapsed) .lost-sidebar__menu {
+    margin-top: 0.75rem;
+  }
+
+  .lost-sidebar__nav.is-collapsed .lost-menu {
+    display: none;
+  }
+}

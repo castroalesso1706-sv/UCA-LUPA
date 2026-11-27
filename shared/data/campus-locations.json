@@ -1,0 +1,12 @@
+[
+  { "id": "ceditec", "label": "CEDITEC" },
+  { "id": "crai", "label": "CRAI" },
+  { "id": "icas", "label": "ICAS" },
+  { "id": "aulas-a", "label": "Aulas A" },
+  { "id": "aulas-b", "label": "Aulas B" },
+  { "id": "aulas-c", "label": "Aulas C" },
+  { "id": "entrada-principal", "label": "Entrada principal" },
+  { "id": "edificio-francisco-andres-escobar", "label": "Edif. Francisco Andrés Escobar" },
+  { "id": "edificio-ignacio-martin-baro", "label": "Edif. P. Ignacio Martín-Baró" },
+  { "id": "auditorio-ignacio-ellacuria", "label": "Auditorio Ignacio Ellacuría" }
+]

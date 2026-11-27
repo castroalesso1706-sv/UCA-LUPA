@@ -1,0 +1,58 @@
+.rewards-section {
+  padding-block: 4rem;
+}
+
+.rewards-heading {
+  max-width: 44rem;
+  margin-bottom: 2.75rem;
+}
+
+.rewards-heading__eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.rewards-heading__title {
+  color: var(--color-primary);
+  font-size: clamp(1.875rem, 3.6vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.rewards-heading__subtitle {
+  margin-top: 0.75rem;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.rewards-heading--inverse .rewards-heading__eyebrow {
+  color: var(--color-yellow);
+}
+
+.rewards-heading--inverse .rewards-heading__title {
+  color: var(--color-on-primary);
+}
+
+.rewards-heading--inverse .rewards-heading__subtitle {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (max-width: 640px) {
+  .rewards-section {
+    padding-block: 2.75rem;
+  }
+
+  .rewards-heading {
+    margin-bottom: 2rem;
+  }
+
+  .rewards-heading__subtitle {
+    font-size: 0.9375rem;
+  }
+}

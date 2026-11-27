@@ -1,0 +1,17 @@
+[
+  {
+    "id": "becas",
+    "title": "Convocatoria para aplicar a becas",
+    "description": "Del 12 de agosto al 23 de septiembre de 2026.",
+    "icon": "../images/icon-megaphone.svg",
+    "link": {
+      "label": "Sobre las becas"
+    }
+  },
+  {
+    "id": "ordinaria",
+    "title": "Convocatoria ordinaria",
+    "description": "Del 24 de septiembre de 2026 al 15 de enero de 2027.",
+    "icon": "../images/icon-megaphone.svg"
+  }
+]

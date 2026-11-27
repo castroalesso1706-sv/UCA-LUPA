@@ -1,0 +1,60 @@
+.profile {
+  background-color: #f7f8fb;
+}
+
+.profile__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 21rem;
+  grid-template-areas:
+    "balance aside"
+    "tier aside"
+    "redeem aside"
+    "movements aside";
+  align-items: start;
+  gap: 1.5rem 2rem;
+  padding-block: 2.5rem 4rem;
+}
+
+.profile__aside {
+  position: sticky;
+  top: 1.5rem;
+  grid-area: aside;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.profile__heading {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  color: var(--color-primary-deep);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (max-width: 960px) {
+  .profile__layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "balance"
+      "member"
+      "tier"
+      "bonus"
+      "redeem"
+      "movements";
+    gap: 1.25rem;
+    padding-block: 1.5rem 3rem;
+  }
+
+  .profile__aside {
+    display: contents;
+  }
+}
+
+@media (max-width: 560px) {
+  .profile__heading {
+    margin-top: 0.75rem;
+    font-size: 1.3125rem;
+  }
+}

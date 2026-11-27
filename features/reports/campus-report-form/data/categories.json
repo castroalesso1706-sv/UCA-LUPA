@@ -1,0 +1,9 @@
+[
+  { "value": "mobiliario-aulas", "label": "Mobiliario y aulas" },
+  { "value": "instalaciones-electricas", "label": "Instalaciones eléctricas e iluminación" },
+  { "value": "fontaneria-sanitarios", "label": "Fontanería y sanitarios" },
+  { "value": "conectividad-tecnologia", "label": "Conectividad y tecnología" },
+  { "value": "limpieza-areas-verdes", "label": "Limpieza y áreas verdes" },
+  { "value": "infraestructura-accesos", "label": "Infraestructura y accesos" },
+  { "value": "seguridad-estacionamiento", "label": "Seguridad y estacionamiento" }
+]

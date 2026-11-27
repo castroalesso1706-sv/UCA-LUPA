@@ -1,0 +1,32 @@
+.redeem {
+  grid-area: redeem;
+  scroll-margin-top: 1.5rem;
+}
+
+.redeem__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.redeem__item {
+  display: flex;
+}
+
+.redeem .reward-card {
+  border-color: var(--color-border);
+  box-shadow: 0 8px 22px rgba(12, 26, 61, 0.08);
+}
+
+@media (hover: hover) {
+  .redeem .reward-card:hover {
+    box-shadow: 0 16px 34px rgba(12, 26, 61, 0.16);
+  }
+}
+
+@media (max-width: 560px) {
+  .redeem__list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}

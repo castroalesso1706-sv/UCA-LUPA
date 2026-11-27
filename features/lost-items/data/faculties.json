@@ -1,0 +1,6 @@
+[
+  { "id": "ciencias-sociales-humanidades", "label": "Facultad de Ciencias Sociales y Humanidades", "available": false },
+  { "id": "ciencias-economicas-empresariales", "label": "Facultad de Ciencias Económicas y Empresariales", "available": false },
+  { "id": "ingenieria-arquitectura", "label": "Facultad de Ingeniería y Arquitectura", "available": true },
+  { "id": "postgrados", "label": "Facultad de Postgrados", "available": false }
+]

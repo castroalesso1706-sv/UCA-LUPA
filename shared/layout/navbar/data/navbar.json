@@ -1,0 +1,68 @@
+{
+  "menu": [
+    {
+      "id": "admision",
+      "label": "Admisión",
+      "hasSubmenu": true
+    },
+    {
+      "id": "oferta-academica",
+      "label": "Oferta académica",
+      "hasSubmenu": true
+    },
+    {
+      "id": "vida-estudiantil",
+      "label": "Vida estudiantil",
+      "hasSubmenu": true
+    },
+    {
+      "id": "acerca-uca",
+      "label": "Acerca de la UCA",
+      "hasSubmenu": true
+    },
+    {
+      "id": "graduados",
+      "label": "Graduados",
+      "hasSubmenu": false
+    },
+    {
+      "id": "uca-lupa",
+      "label": "UCA LUPA",
+      "hasSubmenu": true,
+      "submenu": [
+        {
+          "id": "reportes",
+          "label": "Reportes",
+          "href": "reportes.html"
+        },
+        {
+          "id": "anuncios",
+          "label": "Anuncios",
+          "href": "anuncios.html"
+        },
+        {
+          "id": "rewards",
+          "label": "Rewards",
+          "href": "rewards.html"
+        }
+      ]
+    }
+  ],
+  "quickLinks": [
+    {
+      "id": "correo",
+      "label": "Correo institucional",
+      "icon": "../images/icon-1.svg"
+    },
+    {
+      "id": "biblioteca",
+      "label": "Biblioteca",
+      "icon": "../images/icon-2.svg"
+    },
+    {
+      "id": "comunidad",
+      "label": "Comunidad UCA",
+      "icon": "../images/icon-3.svg"
+    }
+  ]
+}

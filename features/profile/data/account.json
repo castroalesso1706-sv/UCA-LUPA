@@ -1,0 +1,24 @@
+{
+  "member": {
+    "name": "Mariana Rivas",
+    "card": "Carné UCA",
+    "qr": "../wallet/images/qr-code.webp"
+  },
+  "balance": {
+    "points": 620,
+    "progress": 80,
+    "goal": {
+      "points": 800,
+      "reward": "tu combo gratis"
+    }
+  },
+  "tier": {
+    "name": "Búho",
+    "yearPoints": 1240,
+    "next": {
+      "name": "Búho Dorado",
+      "points": 1500,
+      "benefit": "ganar +10 % de puntos extra y una bebida gratis en tu cumpleaños"
+    }
+  }
+}

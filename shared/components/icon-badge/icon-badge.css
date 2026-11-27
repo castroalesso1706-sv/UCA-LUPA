@@ -1,0 +1,38 @@
+.icon-badge {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: var(--icon-badge-size, 3.5rem);
+  height: var(--icon-badge-size, 3.5rem);
+  border-radius: var(--radius-pill);
+  background-color: var(--icon-badge-background);
+}
+
+.icon-badge::before {
+  content: "";
+  width: 48%;
+  height: 48%;
+  background-color: var(--icon-badge-color);
+  -webkit-mask: var(--icon-url) center / contain no-repeat;
+  mask: var(--icon-url) center / contain no-repeat;
+}
+
+.icon-badge--yellow {
+  --icon-badge-background: var(--color-yellow);
+  --icon-badge-color: var(--color-primary-deep);
+}
+
+.icon-badge--navy {
+  --icon-badge-background: var(--color-primary);
+  --icon-badge-color: var(--color-yellow);
+}
+
+.icon-badge--neutral {
+  --icon-badge-background: #dcdcdc;
+  --icon-badge-color: #2b2b2b;
+}
+
+.icon-badge--glass {
+  --icon-badge-background: rgba(255, 255, 255, 0.12);
+  --icon-badge-color: var(--color-on-primary);
+}

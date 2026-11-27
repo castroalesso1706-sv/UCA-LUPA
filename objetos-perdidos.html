@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Objetos perdidos UCA: busca, filtra por lugar y categoría y encuentra las pertenencias resguardadas en el campus.">
+  <meta name="theme-color" content="#0b3b70">
+  <title>Objetos perdidos | Universidad Centroamericana José Simeón Cañas</title>
+
+  <link rel="icon" type="image/webp" href="shared/layout/navbar/images/logo-uca.webp">
+
+  <link rel="stylesheet" href="core/styles/variables.css">
+  <link rel="stylesheet" href="core/styles/reset.css">
+  <link rel="stylesheet" href="core/styles/base.css">
+  <link rel="stylesheet" href="shared/layout/navbar/navbar.css">
+  <link rel="stylesheet" href="shared/layout/footer/footer.css">
+  <link rel="stylesheet" href="shared/components/button/button.css">
+  <link rel="stylesheet" href="shared/components/reveal/reveal.css">
+  <link rel="stylesheet" href="shared/components/icon-badge/icon-badge.css">
+  <link rel="stylesheet" href="features/lost-items/lost-items.css">
+  <link rel="stylesheet" href="features/lost-items/sidebar/sidebar.css">
+  <link rel="stylesheet" href="features/lost-items/gallery/gallery.css">
+
+  <script type="module" src="shared/layout/navbar/navbar.js"></script>
+  <script type="module" src="shared/layout/footer/footer.js"></script>
+  <script type="module" src="features/lost-items/lost-items.js"></script>
+</head>
+<body>
+  <header class="site-header" data-navbar></header>
+
+  <main id="main-content" class="lost-page" tabindex="-1">
+    <aside class="lost-sidebar" aria-label="Búsqueda, facultad y categorías" data-lost-sidebar>
+      <div class="lost-sidebar__title-block">
+        <h1 class="lost-sidebar__title">Objetos perdidos</h1>
+      </div>
+
+      <div class="lost-sidebar__block">
+        <form class="lost-search" role="search" data-lost-search>
+          <label class="visually-hidden" for="lost-search-input">Buscar objeto perdido</label>
+          <span class="lost-search__icon" aria-hidden="true"></span>
+          <input class="lost-search__input" id="lost-search-input" type="search" name="q" placeholder="Buscar objeto perdido" autocomplete="off" data-lost-search-input>
+        </form>
+      </div>
+
+      <div class="lost-sidebar__block lost-faculty">
+        <p class="lost-faculty__heading">
+          <span class="lost-faculty__icon" aria-hidden="true"></span>
+          Facultad
+        </p>
+        <button class="lost-faculty__toggle" type="button" aria-expanded="false" aria-controls="lost-faculty-list" data-faculty-toggle>Selecciona tu facultad</button>
+        <ul class="lost-faculty__list" id="lost-faculty-list" hidden data-faculty-list></ul>
+      </div>
+
+      <nav class="lost-sidebar__block lost-sidebar__nav" aria-labelledby="lost-categories-title" data-lost-nav>
+        <h2 class="lost-sidebar__heading" id="lost-categories-title">
+          <button class="lost-sidebar__menu-toggle" type="button" aria-expanded="true" aria-controls="lost-menu" data-menu-toggle>
+            <span>Categorías</span>
+            <span class="lost-sidebar__menu-current" data-menu-current></span>
+          </button>
+        </h2>
+
+        <div class="lost-sidebar__menu" id="lost-menu">
+          <ul class="lost-menu" data-lost-menu>
+            <li class="lost-menu__entry">
+              <button class="lost-menu__item" type="button" data-category-all>
+                <span class="icon-badge icon-badge--neutral lost-menu__icon lost-menu__icon--home" aria-hidden="true"></span>
+                Inicio
+              </button>
+            </li>
+            <li class="lost-menu__entry">
+              <button class="lost-menu__item lost-menu__item--toggle" type="button" aria-expanded="false" aria-controls="lost-filters" data-filters-toggle>
+                <span class="icon-badge icon-badge--neutral lost-menu__icon lost-menu__icon--filter" aria-hidden="true"></span>
+                Filtros
+              </button>
+              <div class="lost-filters" id="lost-filters" hidden data-filters-panel>
+                <button class="lost-filters__toggle" type="button" aria-expanded="false" aria-controls="lost-locations" data-locations-toggle>Lugar</button>
+                <ul class="lost-filters__list" id="lost-locations" hidden data-location-list></ul>
+                <button class="lost-filters__toggle lost-filters__toggle--static" type="button" aria-expanded="false" aria-disabled="true">Fecha</button>
+              </div>
+            </li>
+          </ul>
+
+          <a class="button lost-sidebar__create" href="publicar-objeto-perdido.html">Crear publicación</a>
+        </div>
+      </nav>
+    </aside>
+
+    <section class="lost-gallery" aria-labelledby="lost-gallery-title" data-lost-gallery>
+      <h2 class="visually-hidden" id="lost-gallery-title">Objetos encontrados en el campus</h2>
+      <p class="visually-hidden" aria-live="polite" data-lost-summary></p>
+      <ul class="lost-gallery__grid" id="lost-grid" data-lost-grid></ul>
+
+      <div class="lost-gallery__empty" hidden data-lost-empty>
+        <p class="lost-gallery__empty-title">No encontramos objetos con esos filtros</p>
+        <p class="lost-gallery__empty-text">Prueba con otra categoría, otro lugar o revisa lo que escribiste en el buscador.</p>
+        <button class="button button--outline" type="button" data-lost-reset>Ver todos los objetos</button>
+      </div>
+
+      <div class="lost-gallery__more">
+        <button class="button lost-gallery__more-button" type="button" aria-controls="lost-grid" hidden data-lost-more>Cargar más</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+</body>
+</html>

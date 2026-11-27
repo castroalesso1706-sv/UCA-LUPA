@@ -1,0 +1,141 @@
+.member-card {
+  grid-area: member;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 10px 28px rgba(12, 26, 61, 0.08);
+  text-align: center;
+}
+
+.member-card__eyebrow {
+  color: var(--color-primary);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.member-card__qr {
+  width: 11rem;
+  margin: 1rem auto 0;
+  padding: 0.875rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+}
+
+.member-card__qr img {
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.member-card__name {
+  margin-top: 1rem;
+  color: var(--color-primary-deep);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.member-card__meta {
+  margin-top: 0.375rem;
+  color: var(--color-text-soft);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.member-card__hint {
+  margin-top: 0.75rem;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.member-card__action {
+  margin-top: 1.25rem;
+}
+
+.bonus-card {
+  grid-area: bonus;
+  padding: 1.25rem 1.5rem;
+  border: 2px solid var(--color-yellow);
+  border-radius: var(--radius-md);
+  background-color: var(--color-primary-night);
+  color: var(--color-on-primary);
+}
+
+.bonus-card__title {
+  color: var(--color-yellow);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.bonus-card__description {
+  margin-top: 0.5rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.qr-dialog {
+  width: min(92vw, 24rem);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 30px 60px rgba(6, 22, 45, 0.35);
+}
+
+.qr-dialog::backdrop {
+  background-color: var(--color-overlay);
+}
+
+.qr-dialog[open] {
+  animation: qr-dialog-in var(--duration-base) var(--ease-emphasized);
+}
+
+.qr-dialog__panel {
+  padding: 1.75rem;
+  text-align: center;
+}
+
+.qr-dialog__title {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.qr-dialog__image {
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+  margin: 1.25rem auto 0;
+  image-rendering: pixelated;
+}
+
+.qr-dialog__name {
+  margin-top: 1rem;
+  color: var(--color-primary-deep);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.qr-dialog__close {
+  margin-top: 1.5rem;
+}
+
+@keyframes qr-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
